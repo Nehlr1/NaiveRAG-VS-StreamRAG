@@ -1,0 +1,17 @@
+[
+  {"query": "Which planet is the largest in the Solar System?", "expects": ["Jupiter"]},
+  {"query": "What is the Great Red Spot and where is it found?", "expects": ["storm", "Jupiter"]},
+  {"query": "Which planet is known as the Red Planet?", "expects": ["Mars"]},
+  {"query": "What are Saturn's rings mostly made of?", "expects": ["ice"]},
+  {"query": "Which planet has the shortest orbital period around the Sun?", "expects": ["Mercury", "88"]},
+  {"query": "Which planet is the hottest and what makes it so hot?", "expects": ["Venus", "greenhouse"]},
+  {"query": "Roughly what fraction of the Solar System's total mass is in the Sun?", "expects": ["99"]},
+  {"query": "About how long does sunlight take to reach Earth?", "expects": ["8"]},
+  {"query": "Which planet rotates on its side, with its axis nearly parallel to its orbit?", "expects": ["Uranus"]},
+  {"query": "Which planet has the strongest winds in the Solar System?", "expects": ["Neptune"]},
+  {"query": "What effect does the Moon have on Earth's oceans?", "expects": ["tide"]},
+  {"query": "Which two planets in the Solar System have no natural satellites?", "expects": ["Mercury", "Venus"]},
+  {"query": "What is Olympus Mons and where is it?", "expects": ["volcano", "Mars"]},
+  {"query": "What is Jupiter mainly composed of?", "expects": ["hydrogen", "helium"]},
+  {"query": "Use the calculator: what is 88 * 4 + 12?", "expects": ["364"]}
+]

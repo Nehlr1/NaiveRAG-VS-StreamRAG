@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+node_modules/
+dist/
+.env
+*.so
+.superpowers/
+.playwright-mcp/
+.claude/
+Applied_AI_Engineer_Assessment.pdf
+docs/
